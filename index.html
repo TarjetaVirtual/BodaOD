@@ -183,6 +183,16 @@ body .tarjeta-ubicacion a.btn-ubicacion:hover {
   background: linear-gradient(135deg, rgba(230,210,168,1), rgba(201,162,77,.75));
   transform: translateY(-2px);
 }
+
+/* ===== FRASE SOBRE LA FOTO ===== */
+.foto-con-frase { position:relative; width:fit-content; max-width:100%; margin:0 auto; }
+.frase-sobre-foto { position:absolute; top:0; left:0; right:0; margin:0; padding:22px 20px 55px; box-sizing:border-box; text-align:center; font-family:'Cormorant Garamond',serif; font-size:clamp(1.1rem,4.5vw,1.6rem); font-style:italic; font-weight:600; line-height:1.4; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.75); background:linear-gradient(to bottom, rgba(0,0,0,.48), rgba(0,0,0,0)); pointer-events:none; }
+
+/* ===== GALERÍA EN PC: un poco más ancha ===== */
+@media (min-width:769px) {
+.carrusel-boda { max-width:1150px; }
+.carrusel-slide img { height:650px; }
+}
 </style>
 </head>
 <body>
@@ -216,14 +226,18 @@ body .tarjeta-ubicacion a.btn-ubicacion:hover {
 </div>
 
 <!-- FOTOS -->
-<section class="foto-inicio"><img src="fod.png" alt="Efrain y Mishel" class="foto-entrada-celular"></section>
-<section class="foto-inicio"><img src="5.jpeg" alt="Efrain y Mishel" class="foto-entrada-celular"></section>
+<section class="foto-inicio"><img src="fod.png" alt="Oscar y Diana" class="foto-entrada-celular"></section>
+<section class="foto-inicio"><img src="5.jpeg" alt="Oscar y Diana" class="foto-entrada-celular"></section>
 <section class="foto-inicio" style="width:100%; display:flex; justify-content:center; overflow:hidden;"><img src="padres.jpg" alt="Padres" class="foto-entrada-celular"></section>
-<section class="foto-inicio"><img src="istockphoto-1053578060-612x612.jpeg" alt="Efrain y Mishel" class="foto-entrada-celular"></section>
+<section class="foto-inicio">
+    <div class="foto-con-frase">
+        <img src="istockphoto-1053578060-612x612.jpeg" alt="Oscar y Diana" class="foto-entrada-celular">
+        <p class="frase-sobre-foto">Casarme contigo es elegirte hoy, mañana y en cada uno de mis días</p>
+    </div>
+</section>
 
 <div class="frase reveal">
-    <p>Te amo tanto, y para que imagines cuánto, cuenta todas las estrellas y súmale una más...</p>
-    <p>Me has hechizado en cuerpo y alma, y te amo. Nunca más desearé separarme de ti.</p>
+    
     <p>Y después de tantos caminos equivocados, por fin nos encontramos, para entender que el amor de nuestras vidas había tardado en llegar, pero nunca nos había dejado de buscar...</p>
     <p class="frase-francesa">Notre amour infini...</p>
 </div>
@@ -243,16 +257,15 @@ body .tarjeta-ubicacion a.btn-ubicacion:hover {
     <img src="fiesta.png" alt="Recepción" class="icono-ubicacion">
     <h3 class="titulo-ubicacion">RECEPCIÓN</h3>
     <div class="info-ubicacion">
-        <p class="hora-ubicacion">17:00</p>
-        <p>Quinta Huasipungo</p>
-        <p>Frente al UPC de Guápulo y Avenida de los Conquistadores</p>
-         <p>Quito - Ecuador</p>
+        <p class="hora-ubicacion">18:00</p>
+      <p><em>A continuación, en el mismo lugar de la ceremonia</em></p>
+    
     </div>
     <a href="https://maps.app.goo.gl/Y97i9aAtHAVnEybs7" target="_blank" class="btn-ubicacion">VER UBICACIÓN</a>
 </div>
 
 <section class="foto-inicio"><img src="itinerario.jpg" alt="Itinerario" class="foto-entrada-celular"></section>
-<section class="foto-inicio" style="width:100%; display:flex; justify-content:center; overflow:hidden;"><img src="4.jpeg" alt="Efrain y Mishel" class="foto-entrada-celular"></section>
+<section class="foto-inicio" style="width:100%; display:flex; justify-content:center; overflow:hidden;"><img src="4.jpeg" alt="Oscar y Diana" class="foto-entrada-celular"></section>
 <section class="foto-inicio" style="width:100%; display:flex; justify-content:center; overflow:hidden;"><img src="reg.jpeg" alt="Regalos" class="foto-entrada-celular"></section>
 <br><br><br><br>
 
@@ -272,12 +285,24 @@ body .tarjeta-ubicacion a.btn-ubicacion:hover {
 </div>
 <br><br>
 
+<div class="frase reveal">
+    <p>Quizás tuvimos que perdernos en otras historias para finalmente encontrarnos y comprender que todo lo vivido nos preparaba para escribir juntos nuestra más hermosa historia de amor.</p>
+</div>
+
 <!-- CARRUSEL -->
 <section class="carrusel-boda">
     <div class="carrusel-track">
-        <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-15 at 11.13.08 (2).jpeg" alt="Efrain y Mishel"></div>
-        <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-15 at 11.13.08 (3).jpeg" alt="Efrain y Mishel"></div>
-        <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-15 at 11.13.08 (4).jpeg" alt="Efrain y Mishel"></div>
+        <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-15 at 11.13.08 (2).jpeg" alt="Oscar y Diana"></div>
+        <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-15 at 11.13.08 (3).jpeg" alt="Oscar y Diana"></div>
+        <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-15 at 11.13.08 (4).jpeg" alt="Oscar y Diana"></div>
+        
+        
+        
+        <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-16 at 10.42.52.jpeg" alt="Oscar y Diana"></div>
+         <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-16 at 10.40.08 (3).jpeg" alt="Oscar y Diana"></div>
+          <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-16 at 10.40.08 (2).jpeg" alt="Oscar y Diana"></div>
+           <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-16 at 10.40.08 (1).jpeg" alt="Oscar y Diana"></div>
+            <div class="carrusel-slide"><img src="WhatsApp Image 2026-12-16 at 10.40.08.jpeg" alt="Oscar y Diana"></div>
     </div>
     <button type="button" class="carrusel-flecha izquierda" aria-label="Foto anterior">‹</button>
     <button type="button" class="carrusel-flecha derecha" aria-label="Foto siguiente">›</button>
@@ -307,6 +332,10 @@ body .tarjeta-ubicacion a.btn-ubicacion:hover {
     </div>
 </div>
 
+<div class="frase reveal">
+    <p>El amor nos encontró,<br>el matrimonio nos une<br>y la vida nos espera</p>
+</div>
+
 <!-- CONTADOR -->
 <div class="capsula-tiempo" style="background-image: url('Captura\ de\ pantalla\ 2026-12-15\ 153802.png');">
     <h3 class="preparate">¡PRONTO!</h3>
@@ -323,6 +352,9 @@ body .tarjeta-ubicacion a.btn-ubicacion:hover {
         </div>
     </div>
     <div style="margin-top:35px;">
+        <p class="fecha-confirmacion" style="margin-bottom: 15px; font-size: 0.95em;">
+            Agradecemos confirmar su asistencia hasta el <strong>04 de enero de 2027</strong>
+        </p>
         <a href="https://wa.me/593995110376?text=¡Hola!%20Quiero%20confirmar%20mi%20asistencia%20a%20la%20boda.%20Nombres:" target="_blank" class="btn-confirmar">CONFIRMAR ASISTENCIA</a>
     </div>
 </div>
